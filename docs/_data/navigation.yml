@@ -7,6 +7,8 @@ side:
         url: "/material-TB1"
       - title: "Material: TB2"
         url: "/material-TB2"
+      - title: "Vocabulary: TB2"
+        url: "/vocabulary"
       - title: "Virtual Machine (VM)"
         url: "/vm"
 
