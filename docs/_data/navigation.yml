@@ -11,6 +11,8 @@ side:
         url: "/vocabulary"
       - title: "Virtual Machine (VM)"
         url: "/vm"
+      - title: "ARM emulation"
+        url: "/ARMemulation"
 
   - title: "External"
     children:
